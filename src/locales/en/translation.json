@@ -1,0 +1,157 @@
+{
+    "app": {
+        "name": "E-Parking",
+        "tagline": "Smart Management",
+        "taglineLogin": "Smart Parking Management"
+    },
+    "nav": {
+        "navigation": "Navigation",
+        "dashboard": "Dashboard",
+        "subscribers": "Subscribers",
+        "addSubscriber": "Add Subscriber",
+        "reports": "Reports"
+    },
+    "auth": {
+        "logout": "Logout",
+        "signIn": "Sign In",
+        "signingIn": "Signing in…",
+        "signInToContinue": "Sign in to your account to continue",
+        "emailAddress": "Email Address",
+        "password": "Password",
+        "loginFailed": "Login failed"
+    },
+    "common": {
+        "back": "← Back",
+        "cancel": "Cancel",
+        "loading": "Loading…",
+        "creating": "Creating…",
+        "createSubscriber": "✓  Create Subscriber",
+        "year": "Year",
+        "month": "Month",
+        "allMonths": "All months",
+        "searchPlaceholder": "Search name, plate, phone…",
+        "total": "Total",
+        "active": "Active",
+        "expired": "Expired",
+        "inactive": "Inactive",
+        "status": "Status",
+        "language": "Language"
+    },
+    "status": {
+        "ACTIVE": "Active",
+        "EXPIRED": "Expired",
+        "INACTIVE": "Inactive"
+    },
+    "months": {
+        "january": "January",
+        "february": "February",
+        "march": "March",
+        "april": "April",
+        "may": "May",
+        "june": "June",
+        "july": "July",
+        "august": "August",
+        "september": "September",
+        "october": "October",
+        "november": "November",
+        "december": "December"
+    },
+    "manager": {
+        "dashboard": {
+            "title": "Dashboard",
+            "subtitle": "Overview of today's parking operations",
+            "totalSubscribers": "Total Subscribers",
+            "activeSubscribers": "Active Subscribers",
+            "todayParking": "Today's Parking",
+            "todayRevenue": "Today's Revenue",
+            "attentionRequired": "Attention Required",
+            "mismatchDetected": "{{count}} subscription mismatch(es) detected today",
+            "allClear": "All Clear",
+            "noMismatches": "No subscription mismatches today"
+        },
+        "subscribers": {
+            "title": "Subscribers",
+            "subtitle": "All registered parking subscribers",
+            "add": "➕  Add Subscriber",
+            "failedLoad": "Failed to load subscribers",
+            "noSubscribers": "No subscribers found",
+            "table": {
+                "name": "Name",
+                "phone": "Phone",
+                "licencePlate": "Licence Plate",
+                "status": "Status"
+            }
+        },
+        "createSubscriber": {
+            "title": "Add New Subscriber",
+            "subtitle": "Register a new monthly parking subscriber",
+            "personalDetails": "Personal Details",
+            "subscriptionPeriod": "Subscription Period",
+            "fullName": "Full Name",
+            "email": "Email",
+            "phoneNumber": "Phone Number",
+            "licencePlate": "Licence Plate",
+            "password": "Password",
+            "startDateTime": "Start Date & Time",
+            "endDateTime": "End Date & Time",
+            "failedCreate": "Failed to create subscriber"
+        },
+        "reports": {
+            "title": "Subscriptions Report",
+            "subtitle": "All subscriptions whose period overlaps",
+            "failedLoad": "Failed to load report",
+            "periodAllMonths": "All months",
+            "noResults": "No results match your search",
+            "noSubscriptions": "No subscriptions found for this period",
+            "showing": "Showing {{filtered}} of {{total}} records",
+            "table": {
+                "index": "#",
+                "name": "Name",
+                "phone": "Phone",
+                "licencePlate": "Licence Plate",
+                "subStart": "Sub Start",
+                "subEnd": "Sub End",
+                "status": "Status"
+            }
+        }
+    },
+    "guard": {
+        "dashboard": {
+            "title": "Guard Dashboard",
+            "subtitle": "Verify subscribers and process walk-in payments",
+            "entryCount": "Today's Entry Count",
+            "revenue": "Today's Revenue",
+            "verifyTitle": "Verify Subscriber",
+            "verifyHelp": "Enter a plate number or phone number to check subscription status",
+            "placeholder": "GT-1234-24  or  +233…",
+            "check": "🔍  Check",
+            "checking": "Checking…",
+            "subscriptionActive": "Subscription Active",
+            "notFound": "Not Found",
+            "notFoundDesc": "No active subscription found. Pay-per-park required.",
+            "inactive": "Subscription Inactive",
+            "inactiveDesc": "Subscription has expired. Pay-per-park required.",
+            "processPayment": "💳  Process Payment",
+            "paymentSuccessful": "Payment Successful",
+            "paymentDesc": "Amount: {{amount}}  •  Ref: {{ref}}"
+        }
+    },
+    "subscriber": {
+        "dashboard": {
+            "title": "My Subscription",
+            "subtitleFallback": "Your parking subscription details",
+            "status": "Status",
+            "daysRemaining": "Days Remaining",
+            "totalPaid": "Total Paid",
+            "plateNumber": "Plate Number",
+            "activeTitle": "Subscription Active",
+            "activeDesc": "Your parking access is currently active. Enjoy hassle-free parking!",
+            "expiredTitle": "Subscription Expired",
+            "expiredDesc": "Your subscription has expired. Please renew to continue parking.",
+            "renewTitle": "Renew Subscription",
+            "renewDesc": "Extend your access for one additional month",
+            "renew": "🔄  Renew (1 Month)",
+            "renewing": "Renewing…"
+        }
+    }
+}

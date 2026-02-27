@@ -1,0 +1,157 @@
+{
+    "app": {
+        "name": "E-Parking",
+        "tagline": "Ubuyobozi bugezweho",
+        "taglineLogin": "Ubuyobozi bugezweho bwa parikingi"
+    },
+    "nav": {
+        "navigation": "Ibigenderwaho",
+        "dashboard": "Urubaho",
+        "subscribers": "Abafatabuguzi",
+        "addSubscriber": "Ongeraho umufatabuguzi",
+        "reports": "Raporo"
+    },
+    "auth": {
+        "logout": "Gusohoka",
+        "signIn": "Injira",
+        "signingIn": "Urimo kwinjira…",
+        "signInToContinue": "Injira kuri konti yawe kugirango ukomeze",
+        "emailAddress": "Aderesi ya imeri",
+        "password": "Ijambo banga",
+        "loginFailed": "Kwinjira byanze"
+    },
+    "common": {
+        "back": "← Subira inyuma",
+        "cancel": "Kureka",
+        "loading": "Birimo gupakururwa…",
+        "creating": "Birimo gukorwa…",
+        "createSubscriber": "✓  Kora umufatabuguzi",
+        "year": "Umwaka",
+        "month": "Ukwezi",
+        "allMonths": "Amezi yose",
+        "searchPlaceholder": "Shakisha izina, pulaki, telefone…",
+        "total": "Byose",
+        "active": "Bikora",
+        "expired": "Byarangiye",
+        "inactive": "Bidakora",
+        "status": "Imiterere",
+        "language": "Ururimi"
+    },
+    "status": {
+        "ACTIVE": "Bikora",
+        "EXPIRED": "Byarangiye",
+        "INACTIVE": "Bidakora"
+    },
+    "months": {
+        "january": "Mutarama",
+        "february": "Gashyantare",
+        "march": "Werurwe",
+        "april": "Mata",
+        "may": "Gicurasi",
+        "june": "Kamena",
+        "july": "Nyakanga",
+        "august": "Kanama",
+        "september": "Nzeli",
+        "october": "Ukwakira",
+        "november": "Ugushyingo",
+        "december": "Ukuboza"
+    },
+    "manager": {
+        "dashboard": {
+            "title": "Urubaho",
+            "subtitle": "Incamake y'ibikorwa bya parikingi by'uyu munsi",
+            "totalSubscribers": "Abafatabuguzi bose",
+            "activeSubscribers": "Abafatabuguzi bakora",
+            "todayParking": "Parikingi y'uyu munsi",
+            "todayRevenue": "Amafaranga yinjijwe uyu munsi",
+            "attentionRequired": "Hakenewe kwitabwaho",
+            "mismatchDetected": "Habonetse {{count}} kutajyana kw'ifatabuguzi uyu munsi",
+            "allClear": "Byose bimeze neza",
+            "noMismatches": "Nta kutajyana kw'ifatabuguzi uyu munsi"
+        },
+        "subscribers": {
+            "title": "Abafatabuguzi",
+            "subtitle": "Abafatabuguzi ba parikingi biyandikishije bose",
+            "add": "➕  Ongeraho umufatabuguzi",
+            "failedLoad": "Byanze kuzana abafatabuguzi",
+            "noSubscribers": "Nta mufatabuguzi wabonetse",
+            "table": {
+                "name": "Izina",
+                "phone": "Telefoni",
+                "licencePlate": "Pulaki",
+                "status": "Imiterere"
+            }
+        },
+        "createSubscriber": {
+            "title": "Ongeraho umufatabuguzi",
+            "subtitle": "Andikisha umufatabuguzi mushya wa buri kwezi",
+            "personalDetails": "Amakuru bwite",
+            "subscriptionPeriod": "Igihe cy'ifatabuguzi",
+            "fullName": "Amazina yose",
+            "email": "Imeri",
+            "phoneNumber": "Nimero ya telefoni",
+            "licencePlate": "Pulaki",
+            "password": "Ijambo banga",
+            "startDateTime": "Itariki n'isaha yo gutangira",
+            "endDateTime": "Itariki n'isaha yo kurangira",
+            "failedCreate": "Byanze gukora umufatabuguzi"
+        },
+        "reports": {
+            "title": "Raporo y'ifatabuguzi",
+            "subtitle": "Iby'ifatabuguzi byose bihura n'igihe",
+            "failedLoad": "Byanze kuzana raporo",
+            "periodAllMonths": "Amezi yose",
+            "noResults": "Nta bisubizo bihuye n'ibyo washakishije",
+            "noSubscriptions": "Nta mafatabuguzi yabonetse muri iki gihe",
+            "showing": "Kwerekana {{filtered}} muri {{total}} byabonetse",
+            "table": {
+                "index": "#",
+                "name": "Izina",
+                "phone": "Telefoni",
+                "licencePlate": "Pulaki",
+                "subStart": "Itangira",
+                "subEnd": "Irangira",
+                "status": "Imiterere"
+            }
+        }
+    },
+    "guard": {
+        "dashboard": {
+            "title": "Urubaho rwa umurinzi",
+            "subtitle": "Genzura abafatabuguzi kandi ukore kwishyura ku binjira",
+            "entryCount": "Abinjiye uyu munsi",
+            "revenue": "Amafaranga yinjijwe uyu munsi",
+            "verifyTitle": "Genzura umufatabuguzi",
+            "verifyHelp": "Andika pulaki cyangwa telefoni kugirango urebe imiterere y'ifatabuguzi",
+            "placeholder": "GT-1234-24  cyangwa  +233…",
+            "check": "🔍  Genzura",
+            "checking": "Birimo kugenzurwa…",
+            "subscriptionActive": "Ifatabuguzi rirakora",
+            "notFound": "Ntabonetse",
+            "notFoundDesc": "Nta fatabuguzi rikora ryabonetse. Bisaba kwishyura.",
+            "inactive": "Ifatabuguzi ryarangiye",
+            "inactiveDesc": "Ifatabuguzi ryarangiye. Bisaba kwishyura.",
+            "processPayment": "💳  Kwishyura",
+            "paymentSuccessful": "Kwishyura byagenze neza",
+            "paymentDesc": "Amafaranga: {{amount}}  •  Ref: {{ref}}"
+        }
+    },
+    "subscriber": {
+        "dashboard": {
+            "title": "Ifatabuguzi ryanjye",
+            "subtitleFallback": "Ibisobanuro by'ifatabuguzi rya parikingi",
+            "status": "Imiterere",
+            "daysRemaining": "Iminsi isigaye",
+            "totalPaid": "Amafaranga yishyuwe",
+            "plateNumber": "Pulaki",
+            "activeTitle": "Ifatabuguzi rirakora",
+            "activeDesc": "Uruhushya rwa parikingi rurakora. Parika nta kibazo!",
+            "expiredTitle": "Ifatabuguzi ryarangiye",
+            "expiredDesc": "Ifatabuguzi ryawe ryarangiye. Ongera urivugurure kugirango ukomeze.",
+            "renewTitle": "Vugurura ifatabuguzi",
+            "renewDesc": "Ongera igihe cy'ukwezi kumwe",
+            "renew": "🔄  Vugurura (Ukwezi 1)",
+            "renewing": "Birimo kuvugururwa…"
+        }
+    }
+}
